@@ -1,0 +1,48 @@
+spring:
+  application:
+    name: settlr-backend
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/settlr?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC}
+    username: ${DB_USERNAME:settlr}
+    password: ${DB_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    # Enabled in Milestone 3 once initial schema migrations are added.
+    enabled: false
+  servlet:
+    multipart:
+      max-file-size: 2MB
+      max-request-size: 5MB
+
+server:
+  port: ${PORT:8080}
+
+settlr:
+  cors:
+    allowed-origin: ${FRONTEND_ORIGIN:http://localhost:5173}
+  session:
+    ttl-hours: ${SESSION_TTL_HOURS:24}
+---
+spring:
+  config:
+    activate:
+      on-profile: h2
+  datasource:
+    url: jdbc:h2:mem:settlr;MODE=MySQL;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+  h2:
+    console:
+      enabled: true
