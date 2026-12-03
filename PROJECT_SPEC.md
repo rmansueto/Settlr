@@ -298,17 +298,17 @@ Complete and test each step before moving on. Check boxes as you go.
 - [x] CI workflow (GitHub Actions) runs backend and frontend tests.
 
 ### Milestone 2: Data and matching engine
-- [ ] Build the fake data generator and commit sample CSVs.
-- [ ] Domain classes, money handling, name and reference normalization.
-- [ ] Matching passes 1 to 6 with unit tests.
-- [ ] Accuracy test passes at >= 95%.
+- [x] Build the fake data generator and commit sample CSVs.
+- [x] Domain classes, money handling, name and reference normalization.
+- [x] Matching passes 1 to 6 with unit tests.
+- [x] Accuracy test passes at >= 95%.
 
 ### Milestone 3: Backend API
-- [ ] CSV parsing and column mapping.
-- [ ] Entities, repositories, migrations.
-- [ ] Endpoints in section 8 with validation and error handling.
-- [ ] Scheduled cleanup job.
-- [ ] Swagger UI available.
+- [x] CSV parsing and column mapping.
+- [x] Entities, repositories, migrations.
+- [x] Endpoints in section 8 with validation and error handling.
+- [x] Scheduled cleanup job.
+- [x] Swagger UI available.
 
 ### Milestone 4: Frontend
 - [ ] Upload page and API client.

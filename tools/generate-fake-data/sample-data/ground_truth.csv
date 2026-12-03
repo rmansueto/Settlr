@@ -1,0 +1,616 @@
+entity_type,row_number,identifier,expected_status,scenario
+ORDER,1,ORD-1275,AMOUNT_MISMATCH,overpaid
+ORDER,2,ORD-1273,AMOUNT_MISMATCH,underpaid
+ORDER,3,ORD-1027,MATCHED,clean_reference_match
+ORDER,4,ORD-1086,MATCHED,clean_reference_match
+ORDER,5,ORD-1300,UNPAID_ORDER,outside_date_window
+ORDER,6,ORD-1267,AMOUNT_MISMATCH,underpaid
+ORDER,7,ORD-1283,UNPAID_ORDER,unpaid_order
+ORDER,8,ORD-1198,MATCHED,clean_reference_match
+ORDER,9,ORD-1009,MATCHED,clean_reference_match
+ORDER,10,ORD-1249,MATCHED,no_ref_mild_typo
+ORDER,11,ORD-1174,MATCHED,clean_reference_match
+ORDER,12,ORD-1066,MATCHED,clean_reference_match
+ORDER,13,ORD-1184,MATCHED,clean_reference_match
+ORDER,14,ORD-1064,MATCHED,clean_reference_match
+ORDER,15,ORD-1017,MATCHED,clean_reference_match
+ORDER,16,ORD-1235,MATCHED,no_ref_exact_name
+ORDER,17,ORD-1298,UNPAID_ORDER,outside_date_window
+ORDER,18,ORD-1099,MATCHED,clean_reference_match
+ORDER,19,ORD-1280,AMOUNT_MISMATCH,overpaid
+ORDER,20,ORD-1227,MATCHED,no_ref_exact_name
+ORDER,21,ORD-1119,MATCHED,clean_reference_match
+ORDER,22,ORD-1175,MATCHED,clean_reference_match
+ORDER,23,ORD-1101,MATCHED,clean_reference_match
+ORDER,24,ORD-1272,AMOUNT_MISMATCH,underpaid
+ORDER,25,ORD-1155,MATCHED,clean_reference_match
+ORDER,26,ORD-1209,MATCHED,clean_reference_match
+ORDER,27,ORD-1166,MATCHED,clean_reference_match
+ORDER,28,ORD-1129,MATCHED,clean_reference_match
+ORDER,29,ORD-1225,MATCHED,clean_reference_match
+ORDER,30,ORD-1214,MATCHED,clean_reference_match
+ORDER,31,ORD-1215,MATCHED,clean_reference_match
+ORDER,32,ORD-1296,UNPAID_ORDER,outside_date_window
+ORDER,33,ORD-1108,MATCHED,clean_reference_match
+ORDER,34,ORD-1111,MATCHED,clean_reference_match
+ORDER,35,ORD-1100,MATCHED,clean_reference_match
+ORDER,36,ORD-1072,MATCHED,clean_reference_match
+ORDER,37,ORD-1089,MATCHED,clean_reference_match
+ORDER,38,ORD-1069,MATCHED,clean_reference_match
+ORDER,39,ORD-1098,MATCHED,clean_reference_match
+ORDER,40,ORD-1045,MATCHED,clean_reference_match
+ORDER,41,ORD-1179,MATCHED,clean_reference_match
+ORDER,42,ORD-1176,MATCHED,clean_reference_match
+ORDER,43,ORD-1075,MATCHED,clean_reference_match
+ORDER,44,ORD-1004,MATCHED,clean_reference_match
+ORDER,45,ORD-1121,MATCHED,clean_reference_match
+ORDER,46,ORD-1043,MATCHED,clean_reference_match
+ORDER,47,ORD-1238,MATCHED,no_ref_name_variation
+ORDER,48,ORD-1244,MATCHED,no_ref_name_variation
+ORDER,49,ORD-1139,MATCHED,clean_reference_match
+ORDER,50,ORD-1123,MATCHED,clean_reference_match
+ORDER,51,ORD-1164,MATCHED,clean_reference_match
+ORDER,52,ORD-1202,MATCHED,clean_reference_match
+ORDER,53,ORD-1106,MATCHED,clean_reference_match
+ORDER,54,ORD-1103,MATCHED,clean_reference_match
+ORDER,55,ORD-1233,MATCHED,no_ref_exact_name
+ORDER,56,ORD-1201,MATCHED,clean_reference_match
+ORDER,57,ORD-1288,UNPAID_ORDER,unpaid_order
+ORDER,58,ORD-1254,MATCHED,no_ref_mild_typo
+ORDER,59,ORD-1115,MATCHED,clean_reference_match
+ORDER,60,ORD-1118,MATCHED,clean_reference_match
+ORDER,61,ORD-1010,MATCHED,clean_reference_match
+ORDER,62,ORD-1018,MATCHED,clean_reference_match
+ORDER,63,ORD-1186,MATCHED,clean_reference_match
+ORDER,64,ORD-1173,MATCHED,clean_reference_match
+ORDER,65,ORD-1200,MATCHED,clean_reference_match
+ORDER,66,ORD-1040,MATCHED,clean_reference_match
+ORDER,67,ORD-1172,MATCHED,clean_reference_match
+ORDER,68,ORD-1263,NEEDS_REVIEW,weak_partial_name
+ORDER,69,ORD-1226,MATCHED,no_ref_exact_name
+ORDER,70,ORD-1037,MATCHED,clean_reference_match
+ORDER,71,ORD-1178,MATCHED,clean_reference_match
+ORDER,72,ORD-1269,AMOUNT_MISMATCH,underpaid
+ORDER,73,ORD-1052,MATCHED,clean_reference_match
+ORDER,74,ORD-1169,MATCHED,clean_reference_match
+ORDER,75,ORD-1292,UNPAID_ORDER,unpaid_order
+ORDER,76,ORD-1128,MATCHED,clean_reference_match
+ORDER,77,ORD-1144,MATCHED,clean_reference_match
+ORDER,78,ORD-1051,MATCHED,clean_reference_match
+ORDER,79,ORD-1259,NEEDS_REVIEW,weak_missing_sender
+ORDER,80,ORD-1109,MATCHED,clean_reference_match
+ORDER,81,ORD-1194,MATCHED,clean_reference_match
+ORDER,82,ORD-1199,MATCHED,clean_reference_match
+ORDER,83,ORD-1221,MATCHED,clean_reference_match
+ORDER,84,ORD-1048,MATCHED,clean_reference_match
+ORDER,85,ORD-1165,MATCHED,clean_reference_match
+ORDER,86,ORD-1290,UNPAID_ORDER,unpaid_order
+ORDER,87,ORD-1266,AMOUNT_MISMATCH,underpaid
+ORDER,88,ORD-1035,MATCHED,clean_reference_match
+ORDER,89,ORD-1207,MATCHED,clean_reference_match
+ORDER,90,ORD-1154,MATCHED,clean_reference_match
+ORDER,91,ORD-1229,MATCHED,no_ref_exact_name
+ORDER,92,ORD-1260,NEEDS_REVIEW,weak_missing_sender
+ORDER,93,ORD-1110,MATCHED,clean_reference_match
+ORDER,94,ORD-1211,MATCHED,clean_reference_match
+ORDER,95,ORD-1181,MATCHED,clean_reference_match
+ORDER,96,ORD-1217,MATCHED,clean_reference_match
+ORDER,97,ORD-1080,MATCHED,clean_reference_match
+ORDER,98,ORD-1177,MATCHED,clean_reference_match
+ORDER,99,ORD-1059,MATCHED,clean_reference_match
+ORDER,100,ORD-1167,MATCHED,clean_reference_match
+ORDER,101,ORD-1246,MATCHED,no_ref_mild_typo
+ORDER,102,ORD-1163,MATCHED,clean_reference_match
+ORDER,103,ORD-1228,MATCHED,no_ref_exact_name
+ORDER,104,ORD-1146,MATCHED,clean_reference_match
+ORDER,105,ORD-1013,MATCHED,clean_reference_match
+ORDER,106,ORD-1032,MATCHED,clean_reference_match
+ORDER,107,ORD-1133,MATCHED,clean_reference_match
+ORDER,108,ORD-1022,MATCHED,clean_reference_match
+ORDER,109,ORD-1044,MATCHED,clean_reference_match
+ORDER,110,ORD-1096,MATCHED,clean_reference_match
+ORDER,111,ORD-1131,MATCHED,clean_reference_match
+ORDER,112,ORD-1171,MATCHED,clean_reference_match
+ORDER,113,ORD-1237,MATCHED,no_ref_name_variation
+ORDER,114,ORD-1054,MATCHED,clean_reference_match
+ORDER,115,ORD-1236,MATCHED,no_ref_name_variation
+ORDER,116,ORD-1287,UNPAID_ORDER,unpaid_order
+ORDER,117,ORD-1060,MATCHED,clean_reference_match
+ORDER,118,ORD-1197,MATCHED,clean_reference_match
+ORDER,119,ORD-1193,MATCHED,clean_reference_match
+ORDER,120,ORD-1104,MATCHED,clean_reference_match
+ORDER,121,ORD-1142,MATCHED,clean_reference_match
+ORDER,122,ORD-1078,MATCHED,clean_reference_match
+ORDER,123,ORD-1250,MATCHED,no_ref_mild_typo
+ORDER,124,ORD-1291,UNPAID_ORDER,unpaid_order
+ORDER,125,ORD-1274,AMOUNT_MISMATCH,overpaid
+ORDER,126,ORD-1081,MATCHED,clean_reference_match
+ORDER,127,ORD-1251,MATCHED,no_ref_mild_typo
+ORDER,128,ORD-1019,MATCHED,clean_reference_match
+ORDER,129,ORD-1170,MATCHED,clean_reference_match
+ORDER,130,ORD-1151,MATCHED,clean_reference_match
+ORDER,131,ORD-1286,UNPAID_ORDER,unpaid_order
+ORDER,132,ORD-1247,MATCHED,no_ref_mild_typo
+ORDER,133,ORD-1112,MATCHED,clean_reference_match
+ORDER,134,ORD-1210,MATCHED,clean_reference_match
+ORDER,135,ORD-1029,MATCHED,clean_reference_match
+ORDER,136,ORD-1216,MATCHED,clean_reference_match
+ORDER,137,ORD-1005,MATCHED,clean_reference_match
+ORDER,138,ORD-1261,NEEDS_REVIEW,weak_partial_name
+ORDER,139,ORD-1161,MATCHED,clean_reference_match
+ORDER,140,ORD-1046,MATCHED,clean_reference_match
+ORDER,141,ORD-1293,UNPAID_ORDER,unpaid_order
+ORDER,142,ORD-1230,MATCHED,no_ref_exact_name
+ORDER,143,ORD-1276,AMOUNT_MISMATCH,overpaid
+ORDER,144,ORD-1219,MATCHED,clean_reference_match
+ORDER,145,ORD-1016,MATCHED,clean_reference_match
+ORDER,146,ORD-1157,MATCHED,clean_reference_match
+ORDER,147,ORD-1149,MATCHED,clean_reference_match
+ORDER,148,ORD-1014,MATCHED,clean_reference_match
+ORDER,149,ORD-1025,MATCHED,clean_reference_match
+ORDER,150,ORD-1278,AMOUNT_MISMATCH,overpaid
+ORDER,151,ORD-1148,MATCHED,clean_reference_match
+ORDER,152,ORD-1071,MATCHED,clean_reference_match
+ORDER,153,ORD-1285,UNPAID_ORDER,unpaid_order
+ORDER,154,ORD-1024,MATCHED,clean_reference_match
+ORDER,155,ORD-1085,MATCHED,clean_reference_match
+ORDER,156,ORD-1084,MATCHED,clean_reference_match
+ORDER,157,ORD-1180,MATCHED,clean_reference_match
+ORDER,158,ORD-1143,MATCHED,clean_reference_match
+ORDER,159,ORD-1120,MATCHED,clean_reference_match
+ORDER,160,ORD-1125,MATCHED,clean_reference_match
+ORDER,161,ORD-1162,MATCHED,clean_reference_match
+ORDER,162,ORD-1011,MATCHED,clean_reference_match
+ORDER,163,ORD-1256,NEEDS_REVIEW,weak_missing_sender
+ORDER,164,ORD-1126,MATCHED,clean_reference_match
+ORDER,165,ORD-1015,MATCHED,clean_reference_match
+ORDER,166,ORD-1050,MATCHED,clean_reference_match
+ORDER,167,ORD-1224,MATCHED,clean_reference_match
+ORDER,168,ORD-1124,MATCHED,clean_reference_match
+ORDER,169,ORD-1030,MATCHED,clean_reference_match
+ORDER,170,ORD-1068,MATCHED,clean_reference_match
+ORDER,171,ORD-1090,MATCHED,clean_reference_match
+ORDER,172,ORD-1245,MATCHED,no_ref_name_variation
+ORDER,173,ORD-1213,MATCHED,clean_reference_match
+ORDER,174,ORD-1203,MATCHED,clean_reference_match
+ORDER,175,ORD-1077,MATCHED,clean_reference_match
+ORDER,176,ORD-1135,MATCHED,clean_reference_match
+ORDER,177,ORD-1034,MATCHED,clean_reference_match
+ORDER,178,ORD-1264,NEEDS_REVIEW,weak_partial_name
+ORDER,179,ORD-1189,MATCHED,clean_reference_match
+ORDER,180,ORD-1258,NEEDS_REVIEW,weak_missing_sender
+ORDER,181,ORD-1132,MATCHED,clean_reference_match
+ORDER,182,ORD-1117,MATCHED,clean_reference_match
+ORDER,183,ORD-1058,MATCHED,clean_reference_match
+ORDER,184,ORD-1122,MATCHED,clean_reference_match
+ORDER,185,ORD-1033,MATCHED,clean_reference_match
+ORDER,186,ORD-1049,MATCHED,clean_reference_match
+ORDER,187,ORD-1255,MATCHED,no_ref_mild_typo
+ORDER,188,ORD-1153,MATCHED,clean_reference_match
+ORDER,189,ORD-1036,MATCHED,clean_reference_match
+ORDER,190,ORD-1150,MATCHED,clean_reference_match
+ORDER,191,ORD-1223,MATCHED,clean_reference_match
+ORDER,192,ORD-1234,MATCHED,no_ref_exact_name
+ORDER,193,ORD-1113,MATCHED,clean_reference_match
+ORDER,194,ORD-1212,MATCHED,clean_reference_match
+ORDER,195,ORD-1252,MATCHED,no_ref_mild_typo
+ORDER,196,ORD-1056,MATCHED,clean_reference_match
+ORDER,197,ORD-1192,MATCHED,clean_reference_match
+ORDER,198,ORD-1282,UNPAID_ORDER,unpaid_order
+ORDER,199,ORD-1094,MATCHED,clean_reference_match
+ORDER,200,ORD-1222,MATCHED,clean_reference_match
+ORDER,201,ORD-1206,MATCHED,clean_reference_match
+ORDER,202,ORD-1082,MATCHED,clean_reference_match
+ORDER,203,ORD-1097,MATCHED,clean_reference_match
+ORDER,204,ORD-1204,MATCHED,clean_reference_match
+ORDER,205,ORD-1088,MATCHED,clean_reference_match
+ORDER,206,ORD-1232,MATCHED,no_ref_exact_name
+ORDER,207,ORD-1137,MATCHED,clean_reference_match
+ORDER,208,ORD-1284,UNPAID_ORDER,unpaid_order
+ORDER,209,ORD-1158,MATCHED,clean_reference_match
+ORDER,210,ORD-1092,MATCHED,clean_reference_match
+ORDER,211,ORD-1241,MATCHED,no_ref_name_variation
+ORDER,212,ORD-1087,MATCHED,clean_reference_match
+ORDER,213,ORD-1114,MATCHED,clean_reference_match
+ORDER,214,ORD-1141,MATCHED,clean_reference_match
+ORDER,215,ORD-1002,MATCHED,clean_reference_match
+ORDER,216,ORD-1031,MATCHED,clean_reference_match
+ORDER,217,ORD-1006,MATCHED,clean_reference_match
+ORDER,218,ORD-1191,MATCHED,clean_reference_match
+ORDER,219,ORD-1195,MATCHED,clean_reference_match
+ORDER,220,ORD-1026,MATCHED,clean_reference_match
+ORDER,221,ORD-1039,MATCHED,clean_reference_match
+ORDER,222,ORD-1294,UNPAID_ORDER,unpaid_order
+ORDER,223,ORD-1253,MATCHED,no_ref_mild_typo
+ORDER,224,ORD-1067,MATCHED,clean_reference_match
+ORDER,225,ORD-1208,MATCHED,clean_reference_match
+ORDER,226,ORD-1257,NEEDS_REVIEW,weak_missing_sender
+ORDER,227,ORD-1008,MATCHED,clean_reference_match
+ORDER,228,ORD-1038,MATCHED,clean_reference_match
+ORDER,229,ORD-1020,MATCHED,clean_reference_match
+ORDER,230,ORD-1053,MATCHED,clean_reference_match
+ORDER,231,ORD-1182,MATCHED,clean_reference_match
+ORDER,232,ORD-1262,NEEDS_REVIEW,weak_partial_name
+ORDER,233,ORD-1218,MATCHED,clean_reference_match
+ORDER,234,ORD-1116,MATCHED,clean_reference_match
+ORDER,235,ORD-1062,MATCHED,clean_reference_match
+ORDER,236,ORD-1240,MATCHED,no_ref_name_variation
+ORDER,237,ORD-1271,AMOUNT_MISMATCH,underpaid
+ORDER,238,ORD-1270,AMOUNT_MISMATCH,underpaid
+ORDER,239,ORD-1057,MATCHED,clean_reference_match
+ORDER,240,ORD-1156,MATCHED,clean_reference_match
+ORDER,241,ORD-1136,MATCHED,clean_reference_match
+ORDER,242,ORD-1243,MATCHED,no_ref_name_variation
+ORDER,243,ORD-1159,MATCHED,clean_reference_match
+ORDER,244,ORD-1127,MATCHED,clean_reference_match
+ORDER,245,ORD-1134,MATCHED,clean_reference_match
+ORDER,246,ORD-1277,AMOUNT_MISMATCH,overpaid
+ORDER,247,ORD-1074,MATCHED,clean_reference_match
+ORDER,248,ORD-1160,MATCHED,clean_reference_match
+ORDER,249,ORD-1265,NEEDS_REVIEW,weak_partial_name
+ORDER,250,ORD-1042,MATCHED,clean_reference_match
+ORDER,251,ORD-1065,MATCHED,clean_reference_match
+ORDER,252,ORD-1105,MATCHED,clean_reference_match
+ORDER,253,ORD-1196,MATCHED,clean_reference_match
+ORDER,254,ORD-1093,MATCHED,clean_reference_match
+ORDER,255,ORD-1239,MATCHED,no_ref_name_variation
+ORDER,256,ORD-1130,MATCHED,clean_reference_match
+ORDER,257,ORD-1091,MATCHED,clean_reference_match
+ORDER,258,ORD-1205,MATCHED,clean_reference_match
+ORDER,259,ORD-1242,MATCHED,no_ref_name_variation
+ORDER,260,ORD-1152,MATCHED,clean_reference_match
+ORDER,261,ORD-1168,MATCHED,clean_reference_match
+ORDER,262,ORD-1299,UNPAID_ORDER,outside_date_window
+ORDER,263,ORD-1047,MATCHED,clean_reference_match
+ORDER,264,ORD-1079,MATCHED,clean_reference_match
+ORDER,265,ORD-1023,MATCHED,clean_reference_match
+ORDER,266,ORD-1183,MATCHED,clean_reference_match
+ORDER,267,ORD-1140,MATCHED,clean_reference_match
+ORDER,268,ORD-1063,MATCHED,clean_reference_match
+ORDER,269,ORD-1295,UNPAID_ORDER,unpaid_order
+ORDER,270,ORD-1145,MATCHED,clean_reference_match
+ORDER,271,ORD-1028,MATCHED,clean_reference_match
+ORDER,272,ORD-1188,MATCHED,clean_reference_match
+ORDER,273,ORD-1281,UNPAID_ORDER,unpaid_order
+ORDER,274,ORD-1190,MATCHED,clean_reference_match
+ORDER,275,ORD-1083,MATCHED,clean_reference_match
+ORDER,276,ORD-1073,MATCHED,clean_reference_match
+ORDER,277,ORD-1041,MATCHED,clean_reference_match
+ORDER,278,ORD-1187,MATCHED,clean_reference_match
+ORDER,279,ORD-1021,MATCHED,clean_reference_match
+ORDER,280,ORD-1289,UNPAID_ORDER,unpaid_order
+ORDER,281,ORD-1012,MATCHED,clean_reference_match
+ORDER,282,ORD-1070,MATCHED,clean_reference_match
+ORDER,283,ORD-1007,MATCHED,clean_reference_match
+ORDER,284,ORD-1095,MATCHED,clean_reference_match
+ORDER,285,ORD-1003,MATCHED,clean_reference_match
+ORDER,286,ORD-1102,MATCHED,clean_reference_match
+ORDER,287,ORD-1055,MATCHED,clean_reference_match
+ORDER,288,ORD-1185,MATCHED,clean_reference_match
+ORDER,289,ORD-1147,MATCHED,clean_reference_match
+ORDER,290,ORD-1231,MATCHED,no_ref_exact_name
+ORDER,291,ORD-1268,AMOUNT_MISMATCH,underpaid
+ORDER,292,ORD-1001,MATCHED,clean_reference_match
+ORDER,293,ORD-1107,MATCHED,clean_reference_match
+ORDER,294,ORD-1279,AMOUNT_MISMATCH,overpaid
+ORDER,295,ORD-1061,MATCHED,clean_reference_match
+ORDER,296,ORD-1248,MATCHED,no_ref_mild_typo
+ORDER,297,ORD-1076,MATCHED,clean_reference_match
+ORDER,298,ORD-1138,MATCHED,clean_reference_match
+ORDER,299,ORD-1220,MATCHED,clean_reference_match
+ORDER,300,ORD-1297,UNPAID_ORDER,outside_date_window
+PAYMENT,1,txn 100057,MATCHED,clean_reference_match
+PAYMENT,2,txn 100003,MATCHED,clean_reference_match
+PAYMENT,3,TXN-100052,MATCHED,clean_reference_match
+PAYMENT,4,txn 100079,MATCHED,clean_reference_match
+PAYMENT,5,txn 100010,MATCHED,clean_reference_match
+PAYMENT,6,Liza Navarro,MATCHED,no_ref_exact_name
+PAYMENT,7,TXN 100010,DUPLICATE_PAYMENT,duplicate_payment
+PAYMENT,8,txn 100170,MATCHED,clean_reference_match
+PAYMENT,9,TXN-100103,MATCHED,clean_reference_match
+PAYMENT,10,Clarisse Lim,MATCHED,no_ref_exact_name
+PAYMENT,11,UNK-500008,UNKNOWN_PAYMENT,unknown_payment
+PAYMENT,12,TXN-100231,AMOUNT_MISMATCH,underpaid
+PAYMENT,13,UNK-500004,UNKNOWN_PAYMENT,unknown_payment
+PAYMENT,14,TXN-100108,MATCHED,clean_reference_match
+PAYMENT,15,Mr. Sofia Soriano,MATCHED,no_ref_name_variation
+PAYMENT,16,TXN-100138,MATCHED,clean_reference_match
+PAYMENT,17,txn 100102,MATCHED,clean_reference_match
+PAYMENT,18,txn 100098,MATCHED,clean_reference_match
+PAYMENT,19,TXN-100171,MATCHED,clean_reference_match
+PAYMENT,20,TXN-100116,MATCHED,clean_reference_match
+PAYMENT,21,TXN-100073,MATCHED,clean_reference_match
+PAYMENT,22,UNK-500007,UNKNOWN_PAYMENT,unknown_payment
+PAYMENT,23,TXN 100004,DUPLICATE_PAYMENT,duplicate_payment
+PAYMENT,24,Katrina Reyes,UNKNOWN_PAYMENT,outside_date_window
+PAYMENT,25,TXN-100229,AMOUNT_MISMATCH,underpaid
+PAYMENT,26,TXN-100034,MATCHED,clean_reference_match
+PAYMENT,27,Maria Castillo,MATCHED,no_ref_exact_name
+PAYMENT,28,TXN-100088,MATCHED,clean_reference_match
+PAYMENT,29,txn 100173,MATCHED,clean_reference_match
+PAYMENT,30,TXN-100009,DUPLICATE_PAYMENT,duplicate_payment
+PAYMENT,31,TXN-100204,MATCHED,clean_reference_match
+PAYMENT,32,TXN-100054,MATCHED,clean_reference_match
+PAYMENT,33,txn 100041,MATCHED,clean_reference_match
+PAYMENT,34,txn 100179,MATCHED,clean_reference_match
+PAYMENT,35,,NEEDS_REVIEW,weak_missing_sender
+PAYMENT,36,txn 100220,MATCHED,clean_reference_match
+PAYMENT,37,Mr. Mateo Alvarez,MATCHED,no_ref_name_variation
+PAYMENT,38,"Ocampo, Patricia",MATCHED,no_ref_name_variation
+PAYMENT,39,txn 100077,MATCHED,clean_reference_match
+PAYMENT,40,txn 100104,MATCHED,clean_reference_match
+PAYMENT,41,UNK-500010,UNKNOWN_PAYMENT,unknown_payment
+PAYMENT,42,TXN-100219,MATCHED,clean_reference_match
+PAYMENT,43,UNK-500001,UNKNOWN_PAYMENT,unknown_payment
+PAYMENT,44,txn 100044,MATCHED,clean_reference_match
+PAYMENT,45,txn 100032,MATCHED,clean_reference_match
+PAYMENT,46,TXN-100217,MATCHED,clean_reference_match
+PAYMENT,47,TXN-100240,AMOUNT_MISMATCH,overpaid
+PAYMENT,48,txn 100163,MATCHED,clean_reference_match
+PAYMENT,49,TXN-100236,AMOUNT_MISMATCH,overpaid
+PAYMENT,50,txn 100107,MATCHED,clean_reference_match
+PAYMENT,51,TXN-100198,MATCHED,clean_reference_match
+PAYMENT,52,txn 100192,MATCHED,clean_reference_match
+PAYMENT,53,Clarisse Villanueva,MATCHED,no_ref_exact_name
+PAYMENT,54,txn 100212,MATCHED,clean_reference_match
+PAYMENT,55,UNK-500009,UNKNOWN_PAYMENT,unknown_payment
+PAYMENT,56,TXN-100183,MATCHED,clean_reference_match
+PAYMENT,57,TXN-100067,MATCHED,clean_reference_match
+PAYMENT,58,TXN 100002,DUPLICATE_PAYMENT,duplicate_payment
+PAYMENT,59,txn 100078,MATCHED,clean_reference_match
+PAYMENT,60,txn 100013,MATCHED,clean_reference_match
+PAYMENT,61,TXN-100071,MATCHED,clean_reference_match
+PAYMENT,62,TXN-100007,MATCHED,clean_reference_match
+PAYMENT,63,txn 100040,MATCHED,clean_reference_match
+PAYMENT,64,TXN 100005,DUPLICATE_PAYMENT,duplicate_payment
+PAYMENT,65,TXN-100001,DUPLICATE_PAYMENT,duplicate_payment
+PAYMENT,66,Marisol Aquino,NEEDS_REVIEW,weak_partial_name
+PAYMENT,67,TXN-100059,MATCHED,clean_reference_match
+PAYMENT,68,TXN-100168,MATCHED,clean_reference_match
+PAYMENT,69,txn 100099,MATCHED,clean_reference_match
+PAYMENT,70,TXN-100233,AMOUNT_MISMATCH,underpaid
+PAYMENT,71,TXN-100178,MATCHED,clean_reference_match
+PAYMENT,72,txn 100021,MATCHED,clean_reference_match
+PAYMENT,73,TXN-100049,MATCHED,clean_reference_match
+PAYMENT,74,Martin Reyes,NEEDS_REVIEW,weak_partial_name
+PAYMENT,75,TXN-100167,MATCHED,clean_reference_match
+PAYMENT,76,TXN-100237,AMOUNT_MISMATCH,overpaid
+PAYMENT,77,TXN-100155,MATCHED,clean_reference_match
+PAYMENT,78,TXN-100084,MATCHED,clean_reference_match
+PAYMENT,79,UNK-500012,UNKNOWN_PAYMENT,unknown_payment
+PAYMENT,80,Bianca Soriano,UNKNOWN_PAYMENT,outside_date_window
+PAYMENT,81,UNK-500011,UNKNOWN_PAYMENT,unknown_payment
+PAYMENT,82,UNK-500006,UNKNOWN_PAYMENT,unknown_payment
+PAYMENT,83,txn 100080,MATCHED,clean_reference_match
+PAYMENT,84,TXN-100083,MATCHED,clean_reference_match
+PAYMENT,85,txn 100070,MATCHED,clean_reference_match
+PAYMENT,86,txn 100042,MATCHED,clean_reference_match
+PAYMENT,87,TXN-100136,MATCHED,clean_reference_match
+PAYMENT,88,TXN-100118,MATCHED,clean_reference_match
+PAYMENT,89,TXN-100150,MATCHED,clean_reference_match
+PAYMENT,90,txn 100210,MATCHED,clean_reference_match
+PAYMENT,91,txn 100174,MATCHED,clean_reference_match
+PAYMENT,92,TXN-100031,MATCHED,clean_reference_match
+PAYMENT,93,TXN-100234,AMOUNT_MISMATCH,overpaid
+PAYMENT,94,TXN-100058,MATCHED,clean_reference_match
+PAYMENT,95,TXN-100014,MATCHED,clean_reference_match
+PAYMENT,96,txn 100131,MATCHED,clean_reference_match
+PAYMENT,97,TXN-100206,MATCHED,clean_reference_match
+PAYMENT,98,TXN-100022,MATCHED,clean_reference_match
+PAYMENT,99,Mr. Gabriel Bautista,MATCHED,no_ref_name_variation
+PAYMENT,100,TXN-100035,MATCHED,clean_reference_match
+PAYMENT,101,TXN-100012,MATCHED,clean_reference_match
+PAYMENT,102,txn 100189,MATCHED,clean_reference_match
+PAYMENT,103,txn 100024,MATCHED,clean_reference_match
+PAYMENT,104,TXN-100113,MATCHED,clean_reference_match
+PAYMENT,105,txn 100172,MATCHED,clean_reference_match
+PAYMENT,106,txn 100180,MATCHED,clean_reference_match
+PAYMENT,107,txn 100056,MATCHED,clean_reference_match
+PAYMENT,108,TXN-100196,MATCHED,clean_reference_match
+PAYMENT,109,TXN-100230,AMOUNT_MISMATCH,underpaid
+PAYMENT,110,txn 100215,MATCHED,clean_reference_match
+PAYMENT,111,Mr. Carlo Mendoza,MATCHED,no_ref_name_variation
+PAYMENT,112,TXN-100075,MATCHED,clean_reference_match
+PAYMENT,113,TXN-100030,MATCHED,clean_reference_match
+PAYMENT,114,TXN-100137,MATCHED,clean_reference_match
+PAYMENT,115,txn 100082,MATCHED,clean_reference_match
+PAYMENT,116,,NEEDS_REVIEW,weak_missing_sender
+PAYMENT,117,TXN-100239,AMOUNT_MISMATCH,overpaid
+PAYMENT,118,TXN 100013,DUPLICATE_PAYMENT,duplicate_payment
+PAYMENT,119,txn 100207,MATCHED,clean_reference_match
+PAYMENT,120,txn 100197,MATCHED,clean_reference_match
+PAYMENT,121,txn 100129,MATCHED,clean_reference_match
+PAYMENT,122,txn 100157,MATCHED,clean_reference_match
+PAYMENT,123,TXN-100036,MATCHED,clean_reference_match
+PAYMENT,124,Lorna Flores,NEEDS_REVIEW,weak_partial_name
+PAYMENT,125,TXN-100158,MATCHED,clean_reference_match
+PAYMENT,126,Gabriel Dizon,MATCHED,no_ref_exact_name
+PAYMENT,127,txn 100164,MATCHED,clean_reference_match
+PAYMENT,128,"Ramos, Paolo",MATCHED,no_ref_name_variation
+PAYMENT,129,TXN-100200,MATCHED,clean_reference_match
+PAYMENT,130,TXN-100110,MATCHED,clean_reference_match
+PAYMENT,131,TXN-100214,MATCHED,clean_reference_match
+PAYMENT,132,txn 100156,MATCHED,clean_reference_match
+PAYMENT,133,txn 100133,MATCHED,clean_reference_match
+PAYMENT,134,"Ocampo, Maria",MATCHED,no_ref_name_variation
+PAYMENT,135,TXN-100050,MATCHED,clean_reference_match
+PAYMENT,136,TXN-100076,MATCHED,clean_reference_match
+PAYMENT,137,txn 100004,MATCHED,clean_reference_match
+PAYMENT,138,Sofia Domingo,MATCHED,no_ref_exact_name
+PAYMENT,139,Danilo Torres,NEEDS_REVIEW,weak_partial_name
+PAYMENT,140,txn 100038,MATCHED,clean_reference_match
+PAYMENT,141,Ramon Velasco,UNKNOWN_PAYMENT,outside_date_window
+PAYMENT,142,TXN-100221,MATCHED,clean_reference_match
+PAYMENT,143,txn 100033,MATCHED,clean_reference_match
+PAYMENT,144,txn 100002,MATCHED,clean_reference_match
+PAYMENT,145,txn 100128,MATCHED,clean_reference_match
+PAYMENT,146,txn 100120,MATCHED,clean_reference_match
+PAYMENT,147,TXN-100072,MATCHED,clean_reference_match
+PAYMENT,148,txn 100123,MATCHED,clean_reference_match
+PAYMENT,149,Clarisse Nvarro,MATCHED,no_ref_mild_typo
+PAYMENT,150,TXN-100026,MATCHED,clean_reference_match
+PAYMENT,151,Elena Dela Cruz,MATCHED,no_ref_exact_name
+PAYMENT,152,TXN-100100,MATCHED,clean_reference_match
+PAYMENT,153,TXN-100111,MATCHED,clean_reference_match
+PAYMENT,154,txn 100149,MATCHED,clean_reference_match
+PAYMENT,155,txn 100187,MATCHED,clean_reference_match
+PAYMENT,156,txn 100094,MATCHED,clean_reference_match
+PAYMENT,157,TXN 100008,DUPLICATE_PAYMENT,duplicate_payment
+PAYMENT,158,TXN-100020,MATCHED,clean_reference_match
+PAYMENT,159,TXN 100006,DUPLICATE_PAYMENT,duplicate_payment
+PAYMENT,160,txn 100122,MATCHED,clean_reference_match
+PAYMENT,161,TXN-100182,MATCHED,clean_reference_match
+PAYMENT,162,txn 100193,MATCHED,clean_reference_match
+PAYMENT,163,UNK-500015,UNKNOWN_PAYMENT,unknown_payment
+PAYMENT,164,txn 100066,MATCHED,clean_reference_match
+PAYMENT,165,txn 100016,MATCHED,clean_reference_match
+PAYMENT,166,TXN-100106,MATCHED,clean_reference_match
+PAYMENT,167,TXN-100159,MATCHED,clean_reference_match
+PAYMENT,168,TXN-100019,MATCHED,clean_reference_match
+PAYMENT,169,TXN-100117,MATCHED,clean_reference_match
+PAYMENT,170,TXN-100223,MATCHED,clean_reference_match
+PAYMENT,171,TXN-100061,MATCHED,clean_reference_match
+PAYMENT,172,TXN-100181,MATCHED,clean_reference_match
+PAYMENT,173,TXN-100009,MATCHED,clean_reference_match
+PAYMENT,174,txn 100115,MATCHED,clean_reference_match
+PAYMENT,175,TXN-100029,MATCHED,clean_reference_match
+PAYMENT,176,TXN-100238,AMOUNT_MISMATCH,overpaid
+PAYMENT,177,TXN-100086,MATCHED,clean_reference_match
+PAYMENT,178,TXN-100228,AMOUNT_MISMATCH,underpaid
+PAYMENT,179,txn 100092,MATCHED,clean_reference_match
+PAYMENT,180,TXN-100121,MATCHED,clean_reference_match
+PAYMENT,181,UNK-500002,UNKNOWN_PAYMENT,unknown_payment
+PAYMENT,182,TXN-100043,MATCHED,clean_reference_match
+PAYMENT,183,TXN-100069,MATCHED,clean_reference_match
+PAYMENT,184,TXN-100205,MATCHED,clean_reference_match
+PAYMENT,185,Angelo Pngilinan,MATCHED,no_ref_mild_typo
+PAYMENT,186,TXN 100003,DUPLICATE_PAYMENT,duplicate_payment
+PAYMENT,187,Mr. Gabriel Aguilar,MATCHED,no_ref_name_variation
+PAYMENT,188,TXN-100208,MATCHED,clean_reference_match
+PAYMENT,189,TXN-100105,MATCHED,clean_reference_match
+PAYMENT,190,TXN-100202,MATCHED,clean_reference_match
+PAYMENT,191,TXN-100195,MATCHED,clean_reference_match
+PAYMENT,192,TXN-100060,MATCHED,clean_reference_match
+PAYMENT,193,TXN-100011,MATCHED,clean_reference_match
+PAYMENT,194,Angelo Dla Cruz,MATCHED,no_ref_mild_typo
+PAYMENT,195,TXN-100184,MATCHED,clean_reference_match
+PAYMENT,196,txn 100188,MATCHED,clean_reference_match
+PAYMENT,197,TXN-100097,MATCHED,clean_reference_match
+PAYMENT,198,txn 100185,MATCHED,clean_reference_match
+PAYMENT,199,Gregorio Velasco,NEEDS_REVIEW,weak_partial_name
+PAYMENT,200,txn 100023,MATCHED,clean_reference_match
+PAYMENT,201,txn 100199,MATCHED,clean_reference_match
+PAYMENT,202,TXN-100087,MATCHED,clean_reference_match
+PAYMENT,203,txn 100006,MATCHED,clean_reference_match
+PAYMENT,204,TXN-100235,AMOUNT_MISMATCH,overpaid
+PAYMENT,205,Diego Soriano,UNKNOWN_PAYMENT,outside_date_window
+PAYMENT,206,txn 100209,MATCHED,clean_reference_match
+PAYMENT,207,TXN-100012,DUPLICATE_PAYMENT,duplicate_payment
+PAYMENT,208,txn 100132,MATCHED,clean_reference_match
+PAYMENT,209,txn 100089,MATCHED,clean_reference_match
+PAYMENT,210,TXN-100162,MATCHED,clean_reference_match
+PAYMENT,211,TXN-100081,MATCHED,clean_reference_match
+PAYMENT,212,UNK-500013,UNKNOWN_PAYMENT,unknown_payment
+PAYMENT,213,TXN-100227,AMOUNT_MISMATCH,underpaid
+PAYMENT,214,TXN-100225,MATCHED,clean_reference_match
+PAYMENT,215,txn 100222,MATCHED,clean_reference_match
+PAYMENT,216,txn 100028,MATCHED,clean_reference_match
+PAYMENT,217,TXN-100134,MATCHED,clean_reference_match
+PAYMENT,218,,NEEDS_REVIEW,weak_missing_sender
+PAYMENT,219,TXN-100191,MATCHED,clean_reference_match
+PAYMENT,220,TXN-100165,MATCHED,clean_reference_match
+PAYMENT,221,txn 100218,MATCHED,clean_reference_match
+PAYMENT,222,UNK-500005,UNKNOWN_PAYMENT,unknown_payment
+PAYMENT,223,txn 100142,MATCHED,clean_reference_match
+PAYMENT,224,txn 100047,MATCHED,clean_reference_match
+PAYMENT,225,TXN-100186,MATCHED,clean_reference_match
+PAYMENT,226,TXN-100051,MATCHED,clean_reference_match
+PAYMENT,227,txn 100046,MATCHED,clean_reference_match
+PAYMENT,228,txn 100176,MATCHED,clean_reference_match
+PAYMENT,229,Patricia Ryes,MATCHED,no_ref_mild_typo
+PAYMENT,230,TXN-100140,MATCHED,clean_reference_match
+PAYMENT,231,txn 100074,MATCHED,clean_reference_match
+PAYMENT,232,TXN-100011,DUPLICATE_PAYMENT,duplicate_payment
+PAYMENT,233,Camille Mndoza,MATCHED,no_ref_mild_typo
+PAYMENT,234,txn 100109,MATCHED,clean_reference_match
+PAYMENT,235,TXN-100194,MATCHED,clean_reference_match
+PAYMENT,236,txn 100160,MATCHED,clean_reference_match
+PAYMENT,237,Ramon Pngilinan,MATCHED,no_ref_mild_typo
+PAYMENT,238,TXN-100152,MATCHED,clean_reference_match
+PAYMENT,239,TXN-100045,MATCHED,clean_reference_match
+PAYMENT,240,txn 100135,MATCHED,clean_reference_match
+PAYMENT,241,TXN-100014,DUPLICATE_PAYMENT,duplicate_payment
+PAYMENT,242,TXN-100055,MATCHED,clean_reference_match
+PAYMENT,243,TXN-100065,MATCHED,clean_reference_match
+PAYMENT,244,Juan Nvarro,MATCHED,no_ref_mild_typo
+PAYMENT,245,Mr. Sofia Velasco,MATCHED,no_ref_name_variation
+PAYMENT,246,txn 100213,MATCHED,clean_reference_match
+PAYMENT,247,TXN-100091,MATCHED,clean_reference_match
+PAYMENT,248,txn 100177,MATCHED,clean_reference_match
+PAYMENT,249,txn 100064,MATCHED,clean_reference_match
+PAYMENT,250,txn 100144,MATCHED,clean_reference_match
+PAYMENT,251,TXN-100017,MATCHED,clean_reference_match
+PAYMENT,252,TXN-100093,MATCHED,clean_reference_match
+PAYMENT,253,TXN-100124,MATCHED,clean_reference_match
+PAYMENT,254,TXN-100226,AMOUNT_MISMATCH,underpaid
+PAYMENT,255,txn 100063,MATCHED,clean_reference_match
+PAYMENT,256,TXN-100148,MATCHED,clean_reference_match
+PAYMENT,257,txn 100127,MATCHED,clean_reference_match
+PAYMENT,258,TXN-100015,MATCHED,clean_reference_match
+PAYMENT,259,txn 100154,MATCHED,clean_reference_match
+PAYMENT,260,txn 100005,MATCHED,clean_reference_match
+PAYMENT,261,TXN-100139,MATCHED,clean_reference_match
+PAYMENT,262,txn 100068,MATCHED,clean_reference_match
+PAYMENT,263,txn 100125,MATCHED,clean_reference_match
+PAYMENT,264,txn 100112,MATCHED,clean_reference_match
+PAYMENT,265,TXN-100141,MATCHED,clean_reference_match
+PAYMENT,266,TXN-100114,MATCHED,clean_reference_match
+PAYMENT,267,txn 100147,MATCHED,clean_reference_match
+PAYMENT,268,Ramon Cstillo,MATCHED,no_ref_mild_typo
+PAYMENT,269,txn 100201,MATCHED,clean_reference_match
+PAYMENT,270,TXN-100130,MATCHED,clean_reference_match
+PAYMENT,271,UNK-500003,UNKNOWN_PAYMENT,unknown_payment
+PAYMENT,272,txn 100151,MATCHED,clean_reference_match
+PAYMENT,273,Paolo Mendoza,MATCHED,no_ref_exact_name
+PAYMENT,274,txn 100101,MATCHED,clean_reference_match
+PAYMENT,275,txn 100161,MATCHED,clean_reference_match
+PAYMENT,276,TXN-100169,MATCHED,clean_reference_match
+PAYMENT,277,TXN-100007,DUPLICATE_PAYMENT,duplicate_payment
+PAYMENT,278,txn 100048,MATCHED,clean_reference_match
+PAYMENT,279,txn 100146,MATCHED,clean_reference_match
+PAYMENT,280,txn 100153,MATCHED,clean_reference_match
+PAYMENT,281,txn 100119,MATCHED,clean_reference_match
+PAYMENT,282,Mateo Domingo,UNKNOWN_PAYMENT,outside_date_window
+PAYMENT,283,txn 100039,MATCHED,clean_reference_match
+PAYMENT,284,TXN-100015,DUPLICATE_PAYMENT,duplicate_payment
+PAYMENT,285,Maria Torres,MATCHED,no_ref_exact_name
+PAYMENT,286,txn 100216,MATCHED,clean_reference_match
+PAYMENT,287,,NEEDS_REVIEW,weak_missing_sender
+PAYMENT,288,txn 100062,MATCHED,clean_reference_match
+PAYMENT,289,"Alvarez, Victor",MATCHED,no_ref_name_variation
+PAYMENT,290,txn 100190,MATCHED,clean_reference_match
+PAYMENT,291,Katrina Santos,MATCHED,no_ref_exact_name
+PAYMENT,292,txn 100085,MATCHED,clean_reference_match
+PAYMENT,293,txn 100203,MATCHED,clean_reference_match
+PAYMENT,294,txn 100008,MATCHED,clean_reference_match
+PAYMENT,295,txn 100053,MATCHED,clean_reference_match
+PAYMENT,296,Angelo Lm,MATCHED,no_ref_mild_typo
+PAYMENT,297,Ramon Pngilinan,MATCHED,no_ref_mild_typo
+PAYMENT,298,TXN-100018,MATCHED,clean_reference_match
+PAYMENT,299,txn 100025,MATCHED,clean_reference_match
+PAYMENT,300,,NEEDS_REVIEW,weak_missing_sender
+PAYMENT,301,TXN-100224,MATCHED,clean_reference_match
+PAYMENT,302,TXN-100143,MATCHED,clean_reference_match
+PAYMENT,303,TXN-100027,MATCHED,clean_reference_match
+PAYMENT,304,txn 100175,MATCHED,clean_reference_match
+PAYMENT,305,TXN-100090,MATCHED,clean_reference_match
+PAYMENT,306,TXN-100001,MATCHED,clean_reference_match
+PAYMENT,307,TXN-100095,MATCHED,clean_reference_match
+PAYMENT,308,UNK-500014,UNKNOWN_PAYMENT,unknown_payment
+PAYMENT,309,TXN-100232,AMOUNT_MISMATCH,underpaid
+PAYMENT,310,TXN-100126,MATCHED,clean_reference_match
+PAYMENT,311,TXN-100211,MATCHED,clean_reference_match
+PAYMENT,312,TXN-100145,MATCHED,clean_reference_match
+PAYMENT,313,txn 100166,MATCHED,clean_reference_match
+PAYMENT,314,txn 100037,MATCHED,clean_reference_match
+PAYMENT,315,TXN-100096,MATCHED,clean_reference_match

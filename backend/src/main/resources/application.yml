@@ -15,8 +15,7 @@ spring:
         jdbc:
           time_zone: UTC
   flyway:
-    # Enabled in Milestone 3 once initial schema migrations are added.
-    enabled: false
+    enabled: true
   servlet:
     multipart:
       max-file-size: 2MB
@@ -30,6 +29,9 @@ settlr:
     allowed-origin: ${FRONTEND_ORIGIN:http://localhost:5173}
   session:
     ttl-hours: ${SESSION_TTL_HOURS:24}
+    cleanup-fixed-delay-ms: 900000
+  rate-limit:
+    uploads-per-minute: ${UPLOAD_RATE_LIMIT_PER_MINUTE:30}
 ---
 spring:
   config:
@@ -42,7 +44,7 @@ spring:
     driver-class-name: org.h2.Driver
   jpa:
     hibernate:
-      ddl-auto: update
+      ddl-auto: validate
   h2:
     console:
       enabled: true
