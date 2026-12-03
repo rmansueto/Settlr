@@ -23,7 +23,7 @@ public class PaymentEntity {
   @JoinColumn(name = "session_id", nullable = false)
   private ReconciliationSession session;
 
-  @Column(name = "row_number", nullable = false)
+  @Column(name = "row_num", nullable = false)
   private int rowNumber;
 
   @Column(name = "payment_date", nullable = false)

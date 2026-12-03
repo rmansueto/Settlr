@@ -13,7 +13,7 @@ CREATE INDEX idx_reconciliation_session_expires_at
 CREATE TABLE payment (
     id BIGINT AUTO_INCREMENT PRIMARY KEY,
     session_id VARCHAR(36) NOT NULL,
-    row_number INT NOT NULL,
+    row_num INT NOT NULL,
     payment_date TIMESTAMP(6) NOT NULL,
     amount_centavos BIGINT NOT NULL,
     reference VARCHAR(255),
@@ -29,7 +29,7 @@ CREATE INDEX idx_payment_session_id
 CREATE TABLE order_record (
     id BIGINT AUTO_INCREMENT PRIMARY KEY,
     session_id VARCHAR(36) NOT NULL,
-    row_number INT NOT NULL,
+    row_num INT NOT NULL,
     order_id VARCHAR(255) NOT NULL,
     order_date TIMESTAMP(6) NOT NULL,
     amount_centavos BIGINT NOT NULL,
