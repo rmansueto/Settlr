@@ -12,6 +12,8 @@ describe('App', () => {
     );
 
     expect(screen.getByText('Settlr')).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: /payment reconciliation/i })).toBeInTheDocument();
+    expect(
+      screen.getByRole('heading', { name: /reconcile payments & orders/i }),
+    ).toBeInTheDocument();
   });
 });

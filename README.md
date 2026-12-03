@@ -2,7 +2,7 @@
 
 **Settlr** is a payment reconciliation web application for small online sellers. Upload an e-wallet or bank statement CSV and an orders CSV, map their columns to a standard schema, and automatically flag matched payments, duplicates, amount mismatches, unpaid orders, and unknown payments.
 
-> **Status:** Milestone 3 (Backend API) complete. Next up: Milestone 4 (Frontend). See [PROJECT_SPEC.md](PROJECT_SPEC.md) for the full specification and roadmap.
+> **Status:** Milestone 4 (Frontend) complete. Next up: Milestone 5 (Ship — deployment & final docs). See [PROJECT_SPEC.md](PROJECT_SPEC.md) for the full specification and roadmap.
 
 ## Tech Stack
 

@@ -311,10 +311,10 @@ Complete and test each step before moving on. Check boxes as you go.
 - [x] Swagger UI available.
 
 ### Milestone 4: Frontend
-- [ ] Upload page and API client.
-- [ ] Column mapping page.
-- [ ] Results dashboard, filters, resolve flow, export.
-- [ ] Privacy page, loading and error states, responsive layout.
+- [x] Upload page and API client.
+- [x] Column mapping page.
+- [x] Results dashboard, filters, resolve flow, export.
+- [x] Privacy page, loading and error states, responsive layout.
 
 ### Milestone 5: Ship
 - [ ] Deploy backend, database, and frontend.

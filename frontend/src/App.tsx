@@ -1,6 +1,8 @@
 import { Link, Route, Routes } from 'react-router-dom';
-import { UploadPage } from './pages/UploadPage';
+import { MappingPage } from './pages/MappingPage';
 import { PrivacyPage } from './pages/PrivacyPage';
+import { ResultsPage } from './pages/ResultsPage';
+import { UploadPage } from './pages/UploadPage';
 
 export default function App() {
   return (
@@ -24,6 +26,8 @@ export default function App() {
       <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8">
         <Routes>
           <Route path="/" element={<UploadPage />} />
+          <Route path="/mapping" element={<MappingPage />} />
+          <Route path="/results/:sessionId" element={<ResultsPage />} />
           <Route path="/privacy" element={<PrivacyPage />} />
         </Routes>
       </main>
