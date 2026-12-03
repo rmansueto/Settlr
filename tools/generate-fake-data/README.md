@@ -1,3 +1,13 @@
-# Synthetic Data Generator (Milestone 2)
+# Synthetic Data Generator
 
-This directory will contain the synthetic CSV and `ground_truth.csv` generator for Settlr demos and accuracy tests.
+Generates deterministic synthetic CSV datasets (`orders.csv`, `payments.csv`, and `ground_truth.csv`) using a fixed random seed (`20261101`) and Filipino-style fake names.
+
+## Run
+
+From the repository root:
+
+```bash
+java tools/generate-fake-data/GenerateFakeData.java
+```
+
+Output is written to `tools/generate-fake-data/sample-data/`.
