@@ -86,10 +86,31 @@ java tools/generate-fake-data/GenerateFakeData.java
 
 Generates deterministic `orders.csv`, `payments.csv`, and `ground_truth.csv` using fake Filipino-style names in `tools/generate-fake-data/sample-data/`.
 
-## Deployment
+## Configuration
 
-- **Backend & Database (Render or Railway):** Build using [backend/Dockerfile](backend/Dockerfile). Set `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`, `FRONTEND_ORIGIN`, `SESSION_TTL_HOURS=24`, and `PORT=8080`.
-- **Frontend (Vercel):** Set root directory to `frontend`, build command `npm run build`, output directory `dist`, and environment variable `VITE_API_BASE_URL` pointing to your deployed backend `/api` URL. [frontend/vercel.json](frontend/vercel.json) handles SPA route rewrites.
+### Backend (Railway)
+
+| Variable | Required | Description |
+|---|---|---|
+| `DB_URL` | Yes | JDBC MySQL connection string (e.g. `jdbc:mysql://<host>:<port>/<db>?useSSL=true&serverTimezone=UTC`) |
+| `DB_USERNAME` | Yes | Database username |
+| `DB_PASSWORD` | Yes | Database password |
+| `SETTLR_CORS_ALLOWED_ORIGIN` | Yes | Comma-separated list of allowed frontend origins (e.g. `https://your-app.vercel.app`) |
+| `SETTLR_CORS_ALLOWED_ORIGIN_PATTERNS` | No | Comma-separated origin patterns for preview deployments (e.g. `https://settlr-*-your-team.vercel.app`) |
+| `SESSION_TTL_HOURS` | No | Hours before uploaded sessions are purged (default `24`) |
+| `PORT` | No | Server port (default `8080`) |
+
+### Frontend (Vercel)
+
+| Variable | Required | Description |
+|---|---|---|
+| `VITE_API_BASE_URL` | Yes | Deployed backend API URL. **Must include `/api` with no trailing slash** (e.g. `https://your-backend.up.railway.app/api`). Vite bakes this value in at build time, so **a redeploy is required after changing it**. |
+
+## Deploying
+
+- **Backend & Database (Railway):** Build using [backend/Dockerfile](backend/Dockerfile) and attach a MySQL 8 service. Set the Railway healthcheck path to `/api/health` (returns `200` `{"status":"ok"}`).
+  - **Flyway note:** If the very first Flyway migration (`V1__create_tables.sql`) fails midway on a fresh database, clean the schema by dropping any partially created tables and `flyway_schema_history` before redeploying so Flyway can run from a clean state.
+- **Frontend (Vercel):** Set root directory to `frontend`, build command `npm run build`, output directory `dist`, and configure `VITE_API_BASE_URL`. [frontend/vercel.json](frontend/vercel.json) handles SPA route rewrites.
 
 ## Demo & Screenshots
 
