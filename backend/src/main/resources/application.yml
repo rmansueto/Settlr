@@ -27,6 +27,7 @@ server:
 settlr:
   cors:
     allowed-origin: ${FRONTEND_ORIGIN:http://localhost:5173}
+    allowed-origin-patterns: ${SETTLR_CORS_ALLOWED_ORIGIN_PATTERNS:}
   session:
     ttl-hours: ${SESSION_TTL_HOURS:24}
     cleanup-fixed-delay-ms: 900000

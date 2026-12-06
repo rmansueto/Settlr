@@ -1,6 +1,7 @@
 package com.settlr.exception;
 
 import com.settlr.csv.CsvValidationException;
+import jakarta.servlet.http.HttpServletRequest;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.HttpStatus;
@@ -12,6 +13,8 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 import org.springframework.web.method.annotation.MethodArgumentTypeMismatchException;
 import org.springframework.web.multipart.MaxUploadSizeExceededException;
 import org.springframework.web.multipart.support.MissingServletRequestPartException;
+import org.springframework.web.servlet.NoHandlerFoundException;
+import org.springframework.web.servlet.resource.NoResourceFoundException;
 
 @RestControllerAdvice
 public class GlobalExceptionHandler {
@@ -54,6 +57,16 @@ public class GlobalExceptionHandler {
   public ResponseEntity<ApiError> handleNotFound(SessionNotFoundException ex) {
     return ResponseEntity.status(HttpStatus.NOT_FOUND)
         .body(new ApiError(ex.getCode(), ex.getMessage()));
+  }
+
+  @ExceptionHandler({NoResourceFoundException.class, NoHandlerFoundException.class})
+  public ResponseEntity<ApiError> handleResourceNotFound(HttpServletRequest request) {
+    log.warn(
+        "Resource not found: path={} status={}",
+        request.getRequestURI(),
+        HttpStatus.NOT_FOUND.value());
+    return ResponseEntity.status(HttpStatus.NOT_FOUND)
+        .body(new ApiError("NOT_FOUND", "Resource not found"));
   }
 
   @ExceptionHandler(RateLimitExceededException.class)
